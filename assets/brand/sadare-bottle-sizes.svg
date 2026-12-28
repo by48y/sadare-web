@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120" role="img" aria-label="SADARÉ Decant Sizes 2.5 mL 5 mL 10 mL 15 mL">
+  <!-- Verbatim bottle outline geometry extracted from https://catalog-sadare.netlify.app/ -->
+  <g transform="translate(36, 36)">
+    <rect x="6" y="0" width="6" height="5" fill="#C9A66B"/>
+    <rect x="2" y="5" width="14" height="6" rx="1" fill="#8C7650"/>
+    <rect x="1" y="11" width="16" height="44" rx="2" fill="none" stroke="#C9A66B" stroke-width="1.2"/>
+    <text x="9" y="74" text-anchor="middle" fill="#D9D2C3" font-family="'Inter', sans-serif" font-size="11">2.5 mL</text>
+  </g>
+  <g transform="translate(116, 28)">
+    <rect x="7" y="0" width="8" height="6" fill="#C9A66B"/>
+    <rect x="3" y="6" width="16" height="7" rx="1" fill="#8C7650"/>
+    <rect x="1" y="13" width="20" height="50" rx="2" fill="none" stroke="#C9A66B" stroke-width="1.2"/>
+    <text x="11" y="82" text-anchor="middle" fill="#D9D2C3" font-family="'Inter', sans-serif" font-size="11">5 mL</text>
+  </g>
+  <g transform="translate(202, 18)">
+    <rect x="9" y="0" width="8" height="7" fill="#C9A66B"/>
+    <rect x="4" y="7" width="18" height="8" rx="1" fill="#8C7650"/>
+    <rect x="1" y="15" width="24" height="58" rx="2" fill="none" stroke="#C9A66B" stroke-width="1.2"/>
+    <text x="13" y="92" text-anchor="middle" fill="#D9D2C3" font-family="'Inter', sans-serif" font-size="11">10 mL</text>
+  </g>
+  <g transform="translate(292, 8)">
+    <rect x="10" y="0" width="10" height="8" fill="#C9A66B"/>
+    <rect x="5" y="8" width="20" height="9" rx="1" fill="#8C7650"/>
+    <rect x="1" y="17" width="28" height="66" rx="2" fill="none" stroke="#C9A66B" stroke-width="1.2"/>
+    <text x="15" y="102" text-anchor="middle" fill="#D9D2C3" font-family="'Inter', sans-serif" font-size="11">15 mL</text>
+  </g>
+</svg>

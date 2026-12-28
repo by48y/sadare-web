@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#12100C" />
+    <title>SADARÉ — Decant Parfum Luxury Yogyakarta | 37 Parfum Mulai 10k</title>
+    <meta
+      name="description"
+      content="SADARÉ Luxury Decants Yogyakarta. Koleksi 37 parfum dari 21 house luxury dalam ukuran 2.5 mL, 5 mL, 10 mL, dan 15 mL mulai Rp 10.000. Poured to order dari botol autentik, order via DM & WhatsApp, COD Yogyakarta."
+    />
+    <meta
+      name="keywords"
+      content="decant parfum Yogyakarta, parfum decant Jogja, SADARE, luxury decants, decant parfum original, COD Yogyakarta, SUNMORI UGM, parfum 2.5 ml 5 ml 10 ml 15 ml"
+    />
+    <meta property="og:title" content="SADARÉ — Luxury Decants Yogyakarta" />
+    <meta
+      property="og:description"
+      content="Smell like your true self. 37 parfum dari 21 house luxury dalam ukuran 2.5–15 mL mulai Rp 10.000. COD Yogyakarta & order via WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://by48y.github.io/sadare-web/assets/og-poster.png" />
+
+    <link rel="preload" href="./assets/fonts/font-59.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/font-5.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      :focus-visible { outline: 2px solid #EAD29F; outline-offset: 3px; }
+      @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
+    </style>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "SADARÉ Luxury Decants",
+        "description": "Koleksi 37 parfum luxury dari 21 house dalam ukuran decant 2.5 mL, 5 mL, 10 mL, dan 15 mL mulai Rp 10.000 di Yogyakarta.",
+        "slogan": "smell like your true self",
+        "url": "https://catalog-sadare.netlify.app/",
+        "telephone": "+62-851-9094-5996",
+        "priceRange": "Rp 10.000 - Rp 620.000",
+        "areaServed": "Yogyakarta, Indonesia",
+        "sameAs": [
+          "https://www.instagram.com/sadare.id/",
+          "https://catalog-sadare.netlify.app/"
+        ]
+      }
+    </script>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js"
+        }
+      }
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+    <script type="module" src="./js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <!-- Floating Smoked-Glass Pill Navigation -->
+    <header class="site-header" id="site-header">
+      <nav class="nav-pill" aria-label="Navigasi utama">
+        <a class="nav-brand" href="#hero" aria-label="SADARÉ beranda">
+          <span class="nav-monogram" aria-hidden="true">S</span>
+          <span class="nav-wordmark" translate="no">SADARÉ</span>
+        </a>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#story" class="nav-link" data-section="story">Story</a>
+          <a href="#compare" class="nav-link" data-section="compare">Compare</a>
+          <a href="#catalog" class="nav-link" data-section="catalog">Catalog</a>
+          <a href="#studio" class="nav-link" data-section="studio">Studio 360°</a>
+          <a href="#craft" class="nav-link" data-section="craft">Craft &amp; COD</a>
+        </div>
+
+        <div class="nav-actions">
+          <a
+            class="nav-ig-pill"
+            href="https://www.instagram.com/sadare.id/"
+            target="_blank"
+            rel="noopener noreferrer"
+            translate="no"
+          >
+            @sadare.id
+          </a>
+          <button
+            type="button"
+            class="nav-cart-btn"
+            id="open-cart-btn"
+            aria-label="Buka keranjang pesanan"
+            aria-controls="cart-drawer"
+            aria-expanded="false"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M6 7h12l1 13H5L6 7Z" />
+              <path d="M9 7V6a3 3 0 0 1 6 0v1" />
+            </svg>
+            <span>Keranjang</span>
+            <span class="cart-badge" id="nav-cart-count">0</span>
+          </button>
+          <button
+            type="button"
+            class="nav-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Buka menu navigasi"
+            aria-controls="mobile-nav-sheet"
+            aria-expanded="false"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Mobile Navigation Sheet -->
+    <div class="mobile-nav-sheet" id="mobile-nav-sheet" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <a href="#story" class="mobile-nav-link">Story</a>
+        <a href="#compare" class="mobile-nav-link">Compare Decant</a>
+        <a href="#catalog" class="mobile-nav-link">Katalog 37 Parfum</a>
+        <a href="#studio" class="mobile-nav-link">Studio 360°</a>
+        <a href="#craft" class="mobile-nav-link">Craft, COD &amp; FAQ</a>
+        <a
+          href="https://www.instagram.com/sadare.id/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mobile-nav-link mobile-nav-ext"
+          translate="no"
+        >
+          Instagram @sadare.id
+        </a>
+      </div>
+    </div>
+
+    <!-- Subtle Chapter Rail (Desktop Edge Pill) -->
+    <aside class="chapter-rail" aria-label="Penanda bagian halaman">
+      <a href="#hero" class="rail-dot is-active" data-rail="hero" aria-label="Hero"><span>Hero</span></a>
+      <a href="#story" class="rail-dot" data-rail="story" aria-label="Story"><span>Story</span></a>
+      <a href="#compare" class="rail-dot" data-rail="compare" aria-label="Compare"><span>Compare</span></a>
+      <a href="#catalog" class="rail-dot" data-rail="catalog" aria-label="Catalog"><span>Catalog</span></a>
+      <a href="#studio" class="rail-dot" data-rail="studio" aria-label="Studio 360"><span>360°</span></a>
+      <a href="#craft" class="rail-dot" data-rail="craft" aria-label="Craft & Yogyakarta"><span>Jogja</span></a>
+    </aside>
+
+    <main id="main">
+      <!-- ==================== ACT 1: FULL-VIEWPORT 3D INTERACTIVE HERO ==================== -->
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-atmosphere" id="hero-atmosphere" aria-hidden="true"></div>
+        <div class="hero-mist-layer" id="hero-mist-layer" aria-hidden="true">
+          <img
+            src="./assets/generated/gen-mist-gold-burst.png"
+            alt=""
+            width="1080"
+            height="1920"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-skyline-layer" id="hero-skyline-layer" aria-hidden="true">
+          <img
+            src="./assets/generated/gen-yogyakarta-tugu-backdrop.png"
+            alt=""
+            width="1080"
+            height="1920"
+          />
+        </div>
+
+        <!-- Giant Monumental Serif Layered Behind the 3D Crystal Vial for True Depth Occlusion -->
+        <div class="hero-giant-stage" aria-hidden="true">
+          <div class="hero-giant-word" id="hero-giant-word" translate="no">SADARÉ</div>
+        </div>
+
+        <!-- Live Interactive Three.js r188 3D Crystal Vial (Overlaps Giant Serif!) -->
+        <div class="hero-vial-stage" id="hero-vial-stage">
+          <canvas id="hero-canvas" aria-label="Botol decant kristal 3D interaktif SADARÉ"></canvas>
+          <img
+            class="vial-fallback-img"
+            src="./assets/generated/gen-vial-decant-cutout.png"
+            alt="Botol decant parfum kaca kristal SADARÉ"
+            width="1080"
+            height="1920"
+            fetchpriority="high"
+          />
+        </div>
+
+        <!-- Peripheral Editorial & Interactive Glass Pills -->
+        <div class="hero-ui">
+          <div class="hero-top-row">
+            <div class="glass-pill hero-location-pill">
+              <span class="pulse-gold" aria-hidden="true"></span>
+              <span>Yogyakarta</span>
+              <span class="sep-slash" aria-hidden="true">/</span>
+              <span>37 Parfum, 21 House</span>
+            </div>
+            <div class="glass-pill hero-hint-pill" aria-hidden="true">
+              Gerakkan kursor untuk memiringkan kristal
+            </div>
+          </div>
+
+          <div class="hero-bottom-row">
+            <div class="hero-copy-block">
+              <p class="hero-tagline" translate="no">“smell like your true self”</p>
+              <h1 id="hero-title" class="hero-headline">
+                Luxury decants tanpa komitmen botol penuh.
+              </h1>
+              <p class="hero-desc">
+                Poured to order dari botol autentik dalam ukuran 2.5, 5, 10, hingga 15&nbsp;mL.
+                Temukan aroma andalanmu dari Yogyakarta mulai Rp&nbsp;10.000.
+              </p>
+              <div class="hero-cta-group">
+                <a href="#catalog" class="btn-primary" id="hero-find-btn">Find Your Scent</a>
+                <button type="button" class="btn-glass" id="hero-start10k-btn">Start from 10k</button>
+              </div>
+            </div>
+
+            <!-- Live Variant Switcher: Morphs 3D Light, Mist, Label & Active Preview Card -->
+            <div class="hero-variant-dock" aria-label="Pilih atmosfer dan parfum unggulan">
+              <div class="variant-pills" id="hero-variant-pills" role="tablist" aria-label="Pilihan aroma hero">
+                <!-- Populated by app.js -->
+              </div>
+              <article class="hero-preview-card" id="hero-preview-card" aria-live="polite">
+                <img
+                  id="hero-card-img"
+                  src="./assets/raw/catalog/lattafa-khamrah.jpg"
+                  alt="Lattafa Khamrah Qahwa"
+                  width="900"
+                  height="900"
+                />
+                <div class="hero-card-body">
+                  <div class="hero-card-house" id="hero-card-house">Lattafa</div>
+                  <div class="hero-card-name" id="hero-card-name">Lattafa Khamrah Qahwa</div>
+                  <div class="hero-card-notes" id="hero-card-notes">Coffee, Cinnamon, Praline, Vanilla</div>
+                  <div class="hero-card-footer">
+                    <span class="hero-card-price" id="hero-card-price">Mulai Rp&nbsp;20.000</span>
+                    <button type="button" class="btn-mini-gold" id="hero-quick-add">+ 2.5 mL</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ACT 2: SCROLL STORY + ORBIT CARDS + SPRAY TRANSITION ==================== -->
+      <section class="story-section" id="story" aria-labelledby="story-heading">
+        <div class="story-sticky" id="story-sticky">
+          <div class="story-backdrop" aria-hidden="true">
+            <img
+              src="./assets/generated/gen-pedestal-obsidian-olive.png"
+              alt=""
+              width="1080"
+              height="1920"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="story-grid">
+            <div class="story-editorial">
+              <p class="section-kicker">Kurasi Decant Yogyakarta</p>
+              <h2 id="story-heading" class="section-title">
+                Satu botol kristal, dua puluh satu rumah parfum dunia.
+              </h2>
+              <p class="section-lead">
+                Dari Dior, YSL, Gucci, Versace, dan Diptyque hingga Lattafa, Afnan, dan French Avenue.
+                Setiap ukuran dituang presisi sesuai pesanan agar kamu bisa mencoba aroma asli langsung di kulit.
+              </p>
+
+              <div class="story-metrics" id="story-metrics">
+                <div class="metric-item">
+                  <span class="metric-value" data-count-to="37">37</span>
+                  <span class="metric-label">Parfum Terkurasi</span>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-value" data-count-to="21">21</span>
+                  <span class="metric-label">House Parfum</span>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-value" data-count-to="4">4</span>
+                  <span class="metric-label">Ukuran 2.5–15&nbsp;mL</span>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-value" data-count-to="10" data-suffix="k">10k</span>
+                  <span class="metric-label">Mulai Dari (IDR)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Orbiting Real Catalog Cards Around Central Vial Showcase -->
+            <div class="story-stage" id="story-stage">
+              <div class="story-vial-core" id="story-vial-core">
+                <img
+                  src="./assets/generated/gen-vial-decant-hero.png"
+                  alt="Vial decant parfum SADARÉ di atas podium gelap"
+                  width="1080"
+                  height="1920"
+                  loading="lazy"
+                />
+              </div>
+              <div class="orbit-cards" id="story-orbit-cards">
+                <!-- 6 real verified catalog cards rendered by app.js -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Real Spray Close-Up Video Transition Layer (Extracted from SADARÉ v2 60fps Video!) -->
+          <div class="story-spray-curtain" id="story-spray-curtain" aria-hidden="true">
+            <div class="spray-media-wrap">
+              <video
+                id="story-spray-video"
+                class="spray-video"
+                src="./media/spray-transition.mp4"
+                poster="./media/spray-poster.jpg"
+                muted
+                loop
+                playsinline
+                preload="none"
+              ></video>
+              <img
+                class="spray-static-fallback"
+                src="./media/spray-poster.jpg"
+                alt=""
+                width="720"
+                height="480"
+                loading="lazy"
+              />
+            </div>
+            <div class="spray-caption">
+              <span class="spray-phrase-top">Coba dulu.</span>
+              <span class="spray-phrase-bottom">Baru jatuh cinta.</span>
+              <span class="spray-sizes-chip">2.5 / 5 / 10 / 15 mL</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ACT 3: INTERACTIVE DRAG COMPARE ==================== -->
+      <section class="compare-section" id="compare" aria-labelledby="compare-heading">
+        <div class="container">
+          <div class="section-head-split">
+            <div>
+              <p class="section-kicker">Perbandingan Nyata</p>
+              <h2 id="compare-heading" class="section-title">
+                Botol penuh melawan fleksibilitas decant SADARÉ.
+              </h2>
+            </div>
+            <p class="section-sub">
+              Geser pembatas di bawah untuk melihat perbedaan pengalaman membawa satu botol utuh dibanding
+              mengoleksi ukuran decant presisi berdasarkan katalog resmi SADARÉ.
+            </p>
+          </div>
+
+          <div class="compare-stage-wrap">
+            <div
+              class="compare-stage"
+              id="compare-stage"
+              role="region"
+              aria-label="Perbandingan interaktif Full Bottle dan SADARÉ Decant"
+            >
+              <!-- Base Layer: SADARÉ Decant (Right Side) -->
+              <div class="compare-pane compare-pane-decant" id="compare-decant-pane">
+                <img
+                  class="compare-bg"
+                  src="./assets/generated/gen-vial-decant-hero.png"
+                  alt="Koleksi vial decant SADARÉ"
+                  width="1080"
+                  height="1920"
+                  loading="lazy"
+                />
+                <div class="compare-scrim compare-scrim-gold" aria-hidden="true"></div>
+                <div class="compare-content compare-content-right">
+                  <span class="compare-tag compare-tag-gold">SADARÉ Decant</span>
+                  <h3>Eksplorasi bebas mulai Rp&nbsp;10.000</h3>
+                  <ul class="compare-list">
+                    <li>4 ukuran fleksibel: 2.5, 5, 10, dan 15&nbsp;mL sesuai kebutuhan</li>
+                    <li>Uji karakter parfum asli langsung di kulit sebelum beli botol penuh</li>
+                    <li>Akses 37 parfum dari 21 house luxury hingga niche dalam satu katalog</li>
+                    <li>Ringkas masuk saku, pouch kerja, hingga kabin perjalanan</li>
+                  </ul>
+                  <div class="compare-sizes-art">
+                    <img
+                      src="./assets/brand/sadare-bottle-sizes.svg"
+                      alt="Ilustrasi skala botol decant 2.5 mL, 5 mL, 10 mL, dan 15 mL"
+                      width="420"
+                      height="92"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Clipped Top Layer: Full Bottle (Left Side) -->
+              <div class="compare-pane compare-pane-full" id="compare-top-pane">
+                <img
+                  class="compare-bg"
+                  src="./assets/raw/instagram/ig-post3-flatlay-bottles.jpg"
+                  alt="Botol parfum penuh"
+                  width="1440"
+                  height="1645"
+                  loading="lazy"
+                />
+                <div class="compare-scrim compare-scrim-dark" aria-hidden="true"></div>
+                <div class="compare-content compare-content-left">
+                  <span class="compare-tag compare-tag-muted">Botol Penuh</span>
+                  <h3>Satu botol, komitmen penuh sejak awal</h3>
+                  <ul class="compare-list">
+                    <li>Satu keputusan pembelian mengunci satu karakter aroma saja</li>
+                    <li>Risiko blind-buy saat aroma belum teruji di kulit sepanjang hari</li>
+                    <li>Botol kaca besar berat dibawa harian dan rentan pecah di tas</li>
+                    <li>Butuh ruang dan anggaran besar untuk merotasi beberapa house</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Draggable Divider Handle (Pointer + Touch + Keyboard Slider) -->
+              <div class="compare-divider" id="compare-divider">
+                <button
+                  type="button"
+                  class="compare-handle"
+                  id="compare-handle"
+                  role="slider"
+                  aria-label="Geser perbandingan Full Bottle dan SADARÉ Decant"
+                  aria-valuemin="8"
+                  aria-valuemax="92"
+                  aria-valuenow="50"
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M9 6l-6 6 6 6M15 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="compare-controls-bar">
+              <div class="compare-quick-btns" role="group" aria-label="Posisi cepat perbandingan">
+                <button type="button" class="pill-toggle" data-compare-pos="92">Fokus Full Bottle</button>
+                <button type="button" class="pill-toggle is-active" data-compare-pos="50">50 / 50</button>
+                <button type="button" class="pill-toggle" data-compare-pos="8">Fokus SADARÉ Decant</button>
+              </div>
+              <span class="compare-live-hint">Tarik tombol tengah atau tekan panah kiri/kanan</span>
+            </div>
+          </div>
+
+          <!-- Real Verified Catalog Budget Explorer (Zero Fake Full-Bottle Prices!) -->
+          <div class="budget-explorer" aria-labelledby="budget-explorer-title">
+            <div class="budget-explorer-head">
+              <div>
+                <h3 id="budget-explorer-title">Simulasi Nyata dari Katalog SADARÉ</h3>
+                <p>Lihat kombinasi nyata ukuran 2.5&nbsp;mL yang bisa kamu coba sesuai anggaran.</p>
+              </div>
+              <div class="budget-tabs" id="budget-scenario-tabs" role="tablist" aria-label="Pilih simulasi anggaran">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+            <div class="budget-result" id="budget-scenario-output" aria-live="polite">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ACT 4: COMPLETE INTERACTIVE CATALOG (37 FRAGRANCES + 4 ACCESSORIES) ==================== -->
+      <section class="catalog-section" id="catalog" aria-labelledby="catalog-heading">
+        <div class="container">
+          <div class="section-head-split">
+            <div>
+              <p class="section-kicker">Katalog Lengkap, 37 Parfum</p>
+              <h2 id="catalog-heading" class="section-title">Temukan aroma berdasarkan house, ukuran, dan anggaran.</h2>
+            </div>
+            <p class="section-sub">
+              Seluruh nama parfum, 21 house, dan harga 2.5 / 5 / 10 / 15&nbsp;mL disinkronkan langsung dari
+              katalog resmi SADARÉ. Pilih ukuran untuk melihat perubahan harga secara langsung.
+            </p>
+          </div>
+
+          <!-- Real-Data Finder & Filter Console -->
+          <div class="catalog-controls" id="catalog-controls">
+            <div class="control-row-top">
+              <div class="search-field">
+                <label for="catalog-search" class="sr-only">Cari parfum atau house</label>
+                <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="M20 20l-3.5-3.5" />
+                </svg>
+                <input
+                  id="catalog-search"
+                  name="q"
+                  type="search"
+                  autocomplete="off"
+                  placeholder="Cari parfum atau house…"
+                />
+                <button type="button" class="search-clear" id="catalog-search-clear" aria-label="Hapus pencarian" hidden>
+                  ×
+                </button>
+              </div>
+
+              <div class="size-switcher-global" role="group" aria-label="Ukuran default katalog">
+                <span class="control-mini-label">Ukuran:</span>
+                <button type="button" class="size-pill is-active" data-global-size="p25">2.5 mL</button>
+                <button type="button" class="size-pill" data-global-size="p5">5 mL</button>
+                <button type="button" class="size-pill" data-global-size="p10">10 mL</button>
+                <button type="button" class="size-pill" data-global-size="p15">15 mL</button>
+              </div>
+
+              <div class="select-group">
+                <label for="catalog-house" class="sr-only">Filter house parfum</label>
+                <select id="catalog-house" name="house">
+                  <option value="all">Semua House (21)</option>
+                </select>
+              </div>
+
+              <div class="select-group">
+                <label for="catalog-sort" class="sr-only">Urutkan katalog</label>
+                <select id="catalog-sort" name="sort">
+                  <option value="featured">Urutan Katalog</option>
+                  <option value="price-asc">Harga Terendah</option>
+                  <option value="price-desc">Harga Tertinggi</option>
+                  <option value="name-asc">Nama A–Z</option>
+                  <option value="house-asc">House A–Z</option>
+                  <option value="notes-first">Dengan Notes Resmi IG</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="control-row-bottom">
+              <div class="budget-pills" id="catalog-budget-pills" role="group" aria-label="Filter rentang harga">
+                <button type="button" class="filter-chip is-active" data-budget="all">Semua Harga</button>
+                <button type="button" class="filter-chip" data-budget="entry">10k – 18k</button>
+                <button type="button" class="filter-chip" data-budget="mid">20k – 30k</button>
+                <button type="button" class="filter-chip" data-budget="premium">35k – 65k</button>
+                <button type="button" class="filter-chip" data-budget="luxury">80k+</button>
+              </div>
+
+              <div class="catalog-meta-bar">
+                <span id="catalog-count-label" class="catalog-count" aria-live="polite">Menampilkan 37 dari 37 parfum</span>
+                <button type="button" class="btn-text-reset" id="catalog-reset-btn" hidden>Reset Filter</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 37-Item Interactive Product Grid -->
+          <div class="catalog-grid" id="catalog-grid">
+            <!-- Populated by app.js -->
+          </div>
+
+          <div class="catalog-empty" id="catalog-empty" hidden>
+            <p>Tidak ada parfum yang cocok dengan kombinasi pencarian dan filter ini.</p>
+            <button type="button" class="btn-glass" id="catalog-empty-reset">Tampilkan Semua 37 Parfum</button>
+          </div>
+
+          <!-- Verified Catalog Accessories Section -->
+          <div class="accessories-block" id="accessories" aria-labelledby="accessories-heading">
+            <div class="accessories-head">
+              <div>
+                <p class="section-kicker">Complete Your Experience</p>
+                <h3 id="accessories-heading" class="accessories-title">Atomizer &amp; Aksesori Katalog</h3>
+              </div>
+              <p class="accessories-sub">4 pilihan atomizer isi ulang resmi yang tersedia di katalog SADARÉ.</p>
+            </div>
+            <div class="accessories-grid" id="accessories-grid">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ACT 5: INTERACTIVE 360° 3D DECANT CONFIGURATOR ==================== -->
+      <section class="studio-section" id="studio" aria-labelledby="studio-heading">
+        <div class="container">
+          <div class="section-head-split">
+            <div>
+              <p class="section-kicker">Studio Interaktif 360°</p>
+              <h2 id="studio-heading" class="section-title">Rancang decant pribadimu dalam ruang tiga dimensi.</h2>
+            </div>
+            <p class="section-sub">
+              Tarik botol untuk memutar 360°, ganti ukuran 2.5 hingga 15&nbsp;mL untuk melihat proporsi botol berubah,
+              coba semprotan mist, lalu pesan langsung via WhatsApp.
+            </p>
+          </div>
+
+          <div class="studio-shell">
+            <!-- Left: Live 360 Drag-Rotate Three.js Canvas -->
+            <div class="studio-viewport" id="studio-viewport">
+              <div class="studio-hud-top">
+                <span class="glass-pill studio-angle-pill" id="studio-angle-readout">360° / 14°</span>
+                <div class="studio-mood-pills" role="group" aria-label="Pencahayaan studio">
+                  <button type="button" class="mood-dot is-active" data-studio-mood="gold" aria-label="Cahaya Studio Gold">Gold</button>
+                  <button type="button" class="mood-dot" data-studio-mood="maroon" aria-label="Cahaya Keraton Maroon">Maroon</button>
+                  <button type="button" class="mood-dot" data-studio-mood="olive" aria-label="Cahaya Midnight Olive">Olive</button>
+                </div>
+              </div>
+
+              <canvas
+                id="studio-canvas"
+                tabindex="0"
+                role="application"
+                aria-label="Preview 3D botol decant SADARÉ yang dapat diputar 360 derajat. Gunakan drag mouse, sentuh, atau panah kiri dan kanan."
+              ></canvas>
+
+              <img
+                class="vial-fallback-img studio-fallback-img"
+                src="./assets/generated/gen-vial-decant-cutout.png"
+                alt="Preview botol decant SADARÉ"
+                width="1080"
+                height="1920"
+                loading="lazy"
+              />
+
+              <div class="studio-hud-bottom">
+                <div class="studio-action-pills">
+                  <button type="button" class="pill-btn-sm" id="studio-rot-left" aria-label="Putar kiri">Putar Kiri</button>
+                  <button type="button" class="pill-btn-sm" id="studio-rot-right" aria-label="Putar kanan">Putar Kanan</button>
+                  <button type="button" class="pill-btn-sm is-active" id="studio-autospin" aria-pressed="true">Auto-Putar</button>
+                  <button type="button" class="pill-btn-sm" id="studio-reset">Reset</button>
+                </div>
+                <button type="button" class="btn-spray-test" id="studio-spray-btn">Test Semprot Mist</button>
+              </div>
+            </div>
+
+            <!-- Right: Configurator Panel -->
+            <div class="studio-panel">
+              <div class="cfg-field">
+                <label for="cfg-fragrance" class="cfg-label">1. Pilih Parfum (37 Koleksi)</label>
+                <select id="cfg-fragrance" name="cfg-fragrance"></select>
+                <div class="cfg-selected-preview" id="cfg-selected-preview">
+                  <img id="cfg-frag-img" src="./assets/raw/catalog/lattafa-khamrah.jpg" alt="" width="900" height="900" loading="lazy" />
+                  <div>
+                    <div class="cfg-frag-house" id="cfg-frag-house">Lattafa</div>
+                    <div class="cfg-frag-notes" id="cfg-frag-notes">Coffee, Cinnamon, Praline, Vanilla</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cfg-field">
+                <span class="cfg-label">2. Pilih Ukuran Decant</span>
+                <div class="cfg-size-grid" id="cfg-size-grid" role="radiogroup" aria-label="Ukuran decant konfigurator">
+                  <!-- Populated by app.js -->
+                </div>
+              </div>
+
+              <div class="cfg-field cfg-qty-row">
+                <span class="cfg-label">3. Jumlah Botol</span>
+                <div class="qty-stepper">
+                  <button type="button" class="qty-btn" id="cfg-qty-dec" aria-label="Kurangi jumlah">−</button>
+                  <span class="qty-val" id="cfg-qty-val">1</span>
+                  <button type="button" class="qty-btn" id="cfg-qty-inc" aria-label="Tambah jumlah">+</button>
+                </div>
+              </div>
+
+              <div class="cfg-field">
+                <span class="cfg-label">4. Tambah Atomizer Katalog (Opsional)</span>
+                <div class="cfg-acc-grid" id="cfg-acc-grid" role="radiogroup" aria-label="Aksesori atomizer opsional">
+                  <!-- Populated by app.js -->
+                </div>
+              </div>
+
+              <div class="cfg-summary">
+                <div class="cfg-total-row">
+                  <span>Estimasi Total</span>
+                  <strong class="cfg-total-price" id="cfg-total-price">Rp&nbsp;68.000</strong>
+                </div>
+                <p class="cfg-summary-note" id="cfg-summary-note">
+                  Lattafa Khamrah Qahwa (10 mL) × 1, poured to order
+                </p>
+                <div class="cfg-cta-row">
+                  <button type="button" class="btn-glass" id="cfg-add-cart">Tambah ke Keranjang</button>
+                  <a
+                    href="#"
+                    id="cfg-wa-order"
+                    class="btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Order via WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ACT 6: 21-HOUSE MARQUEE, CRAFT, YOGYAKARTA COD, IG & FAQ ==================== -->
+      <section class="craft-section" id="craft" aria-labelledby="craft-heading">
+        <!-- 21 Fragrance Houses Continuous Marquee -->
+        <div class="marquee-wrap" aria-label="21 rumah parfum dalam koleksi SADARÉ">
+          <div class="marquee-track" id="houses-marquee-track">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="container">
+          <!-- 4-Step Sequential Poured to Order Process -->
+          <div class="process-block">
+            <div class="section-head-split">
+              <div>
+                <p class="section-kicker">Poured to Order</p>
+                <h2 id="craft-heading" class="section-title">Dari botol autentik menuju vial pribadimu.</h2>
+              </div>
+              <p class="section-sub">
+                Setiap pesanan decant dituang langsung saat pesanan masuk — bukan stok lama yang mengendap —
+                dengan pelabelan rapi dan pengemasan aman.
+              </p>
+            </div>
+
+            <ol class="process-steps">
+              <li class="process-step">
+                <span class="step-num">Tahap 1</span>
+                <h3>Botol Autentik</h3>
+                <p>Seluruh 37 parfum bersumber dari botol autentik milik koleksi resmi SADARÉ di Yogyakarta.</p>
+              </li>
+              <li class="process-step">
+                <span class="step-num">Tahap 2</span>
+                <h3>Takaran Presisi</h3>
+                <p>Dituang higienis ke vial spray kaca ukuran 2.5, 5, 10, atau 15&nbsp;mL sesuai pesananmu.</p>
+              </li>
+              <li class="process-step">
+                <span class="step-num">Tahap 3</span>
+                <h3>Label &amp; Segel Rapi</h3>
+                <p>Setiap botol diberi label identitas aroma yang jelas agar koleksimu mudah dibedakan.</p>
+              </li>
+              <li class="process-step">
+                <span class="step-num">Tahap 4</span>
+                <h3>Packing Aman &amp; COD</h3>
+                <p>Siap dikirim atau COD wilayah Yogyakarta serta hadir di SUNMORI UGM &amp; acara pilihan.</p>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Yogyakarta Presence & COD Highlight -->
+          <div class="jogja-banner">
+            <img
+              class="jogja-bg"
+              src="./assets/generated/gen-yogyakarta-tugu-backdrop.png"
+              alt=""
+              width="1080"
+              height="1920"
+              loading="lazy"
+            />
+            <div class="jogja-content">
+              <p class="section-kicker">Jogja Based, COD Yogyakarta</p>
+              <h3>Temui SADARÉ di Yogyakarta &amp; SUNMORI UGM.</h3>
+              <p>
+                Berbasis di Yogyakarta, tersedia opsi COD Yogyakarta, temu langsung di SUNMORI UGM &amp;
+                Selected Events, atau pemesanan cepat lewat Instagram DM dan WhatsApp.
+              </p>
+              <div class="jogja-actions">
+                <a
+                  href="https://wa.me/6285190945996?text=Halo%20SADAR%C3%89%2C%20saya%20ingin%20bertanya%20tentang%20koleksi%20decant%20dan%20COD%20Yogyakarta"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary"
+                >
+                  Chat WhatsApp +62 851-9094-5996
+                </a>
+                <a
+                  href="https://www.instagram.com/sadare.id/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-glass"
+                  translate="no"
+                >
+                  DM @sadare.id
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Verified Instagram @sadare.id Gallery -->
+          <div class="ig-section" aria-labelledby="ig-heading">
+            <div class="ig-head">
+              <div>
+                <p class="section-kicker" translate="no">Instagram @sadare.id</p>
+                <h3 id="ig-heading">Sorotan dari komunitas SADARÉ</h3>
+              </div>
+              <a
+                href="https://www.instagram.com/sadare.id/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-glass"
+              >
+                Buka Profil Instagram
+              </a>
+            </div>
+            <div class="ig-grid">
+              <a class="ig-card" href="https://www.instagram.com/sadare.id/" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/raw/instagram/ig-post1-rebrand-poster.jpg" alt="Poster SADARÉ Luxury Decants Yogyakarta" width="1080" height="1080" loading="lazy" />
+                <span>SADARÉ Is Back, Starting at 10K</span>
+              </a>
+              <a class="ig-card" href="https://www.instagram.com/sadare.id/" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/raw/instagram/ig-post3-flatlay-bottles.jpg" alt="Koleksi botol parfum autentik SADARÉ" width="1440" height="1645" loading="lazy" />
+                <span>Koleksi Botol Autentik</span>
+              </a>
+              <a class="ig-card" href="https://www.instagram.com/sadare.id/" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/raw/instagram/ig-post5-fw-yyy-card.jpg" alt="Kartu aroma FW Prive Series YYY dan J'Adore In Joy" width="1440" height="1440" loading="lazy" />
+                <span>FW YYY &amp; J'Adore In Joy</span>
+              </a>
+              <a class="ig-card" href="https://www.instagram.com/sadare.id/" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/raw/instagram/ig-post9-fresh-drops.jpg" alt="New Arrival Lattafa Khamrah Qahwa, Fakhar, BSP Bluepoint" width="1440" height="1440" loading="lazy" />
+                <span>Lattafa &amp; BSP Bluepoint Drops</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Accessible Factual FAQ -->
+          <div class="faq-section" aria-labelledby="faq-heading">
+            <div class="faq-intro">
+              <p class="section-kicker">Pertanyaan Umum</p>
+              <h3 id="faq-heading">Hal yang sering ditanyakan sebelum order.</h3>
+            </div>
+            <div class="faq-list" id="faq-list">
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Apakah semua decant SADARÉ diambil dari botol autentik?</span>
+                  <span class="faq-plus" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Ya. Seluruh decant dituang sesuai pesanan (poured to order) langsung dari botol parfum autentik koleksi SADARÉ.</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Ukuran apa saja yang tersedia dan berapa harga awalnya?</span>
+                  <span class="faq-plus" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Tersedia 4 ukuran: 2.5&nbsp;mL, 5&nbsp;mL, 10&nbsp;mL, dan 15&nbsp;mL untuk seluruh 37 parfum dari 21 house, mulai Rp&nbsp;10.000 untuk ukuran 2.5&nbsp;mL.</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Bagaimana alur pemesanan melalui WhatsApp atau DM?</span>
+                  <span class="faq-plus" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Pilih parfum dan ukuran ke keranjang atau melalui Studio 360°, lalu klik Order via WhatsApp. Format pesanan otomatis mencakup nomor pesanan dan kode unik 3 digit agar verifikasi lebih cepat, atau hubungi DM Instagram @sadare.id.</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Apakah tersedia COD Yogyakarta dan belanja langsung?</span>
+                  <span class="faq-plus" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Tersedia opsi COD Yogyakarta melalui konfirmasi WhatsApp, serta kehadiran langsung SADARÉ di SUNMORI UGM dan event pilihan yang diumumkan di Instagram @sadare.id.</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Apakah bisa menambah atomizer atau case isi ulang?</span>
+                  <span class="faq-plus" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Bisa. Katalog menyediakan 4 pilihan atomizer isi ulang: Black Atomizer (20k), Cat Keychain Atomizer (25k), Ribbon Keychain Atomizer (25k), dan Premium Black Atomizer (35k).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-wordmark" translate="no">SADARÉ</div>
+          <p class="footer-sub">LUXURY DECANTS, YOGYAKARTA</p>
+          <p class="footer-tagline" translate="no">“smell like your true self”</p>
+          <p class="footer-legal">
+            Harga ditampilkan dalam IDR (k = ribu). Decants poured to order dari botol autentik.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <a href="#hero">Beranda 3D</a>
+          <a href="#story">Story &amp; Kurasi</a>
+          <a href="#compare">Full Bottle vs Decant</a>
+          <a href="#catalog">Katalog 37 Parfum</a>
+          <a href="#studio">Studio 360°</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pemesanan</h4>
+          <a href="https://wa.me/6285190945996" target="_blank" rel="noopener noreferrer">WhatsApp +62 851-9094-5996</a>
+          <a href="https://www.instagram.com/sadare.id/" target="_blank" rel="noopener noreferrer" translate="no">Instagram @sadare.id</a>
+          <a href="https://catalog-sadare.netlify.app/" target="_blank" rel="noopener noreferrer">Katalog Resmi SADARÉ</a>
+          <span class="footer-note">COD Yogyakarta, SUNMORI UGM</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div
+      class="modal-backdrop"
+      id="product-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-hidden="true"
+    >
+      <div class="modal-card" id="modal-card">
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Tutup detail parfum">×</button>
+        <div class="modal-body-grid">
+          <div class="modal-media">
+            <img id="modal-img" src="./assets/raw/catalog/lattafa-khamrah.jpg" alt="" width="900" height="900" />
+            <span class="modal-badge" id="modal-house-badge">Lattafa</span>
+          </div>
+          <div class="modal-info">
+            <h3 id="modal-title" class="modal-title">Lattafa Khamrah Qahwa</h3>
+            <p class="modal-authentic">Poured to order dari botol autentik, tersedia di Yogyakarta</p>
+
+            <div class="modal-notes-box" id="modal-notes-box" hidden>
+              <span class="modal-notes-label">Catatan Aroma Terverifikasi (@sadare.id)</span>
+              <div class="modal-notes-grid" id="modal-notes-content"></div>
+            </div>
+
+            <div class="modal-sizes-wrap">
+              <span class="modal-section-lbl">Pilih Ukuran</span>
+              <div class="modal-size-grid" id="modal-size-grid" role="radiogroup" aria-label="Pilih ukuran produk"></div>
+            </div>
+
+            <div class="modal-bottom-bar">
+              <div class="qty-stepper">
+                <button type="button" class="qty-btn" id="modal-qty-dec" aria-label="Kurangi jumlah">−</button>
+                <span class="qty-val" id="modal-qty-val">1</span>
+                <button type="button" class="qty-btn" id="modal-qty-inc" aria-label="Tambah jumlah">+</button>
+              </div>
+              <div class="modal-price-wrap">
+                <span class="modal-price-lbl">Subtotal</span>
+                <strong class="modal-price-val" id="modal-price-val">Rp&nbsp;20.000</strong>
+              </div>
+            </div>
+
+            <div class="modal-cta-row">
+              <button type="button" class="btn-primary" id="modal-add-cart">Tambah ke Keranjang</button>
+              <a id="modal-wa-direct" href="#" target="_blank" rel="noopener noreferrer" class="btn-glass">
+                Order via WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide-Out Shopping Cart Drawer -->
+    <div
+      class="drawer-backdrop"
+      id="cart-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-drawer-title"
+      aria-hidden="true"
+    >
+      <div class="drawer-panel" id="cart-drawer-panel">
+        <div class="drawer-head">
+          <div>
+            <h3 id="cart-drawer-title">Pesanan Anda</h3>
+            <span class="drawer-order-id" id="cart-order-id">Order #SD0000</span>
+          </div>
+          <button type="button" class="modal-close" id="close-cart-btn" aria-label="Tutup keranjang">×</button>
+        </div>
+
+        <div class="drawer-items" id="cart-items-list">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="drawer-footer" id="cart-footer">
+          <div class="delivery-toggle" role="radiogroup" aria-label="Metode pengiriman">
+            <button type="button" class="delivery-opt is-active" data-delivery="COD Yogyakarta">COD Yogyakarta</button>
+            <button type="button" class="delivery-opt" data-delivery="Kirim Ekspedisi">Kirim Ekspedisi</button>
+          </div>
+
+          <div class="drawer-totals">
+            <div class="drawer-row">
+              <span>Total Produk</span>
+              <strong id="cart-subtotal">Rp&nbsp;0</strong>
+            </div>
+            <div class="drawer-row drawer-row-unique">
+              <span>Transfer Tepat (Kode Unik)</span>
+              <strong id="cart-exact-total">Rp&nbsp;0</strong>
+            </div>
+            <p class="drawer-hint">
+              3 angka terakhir adalah kode unik seperti format resmi katalog SADARÉ agar pembayaran lebih cepat diverifikasi.
+            </p>
+          </div>
+
+          <div class="drawer-actions">
+            <a
+              id="cart-wa-checkout"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary btn-full"
+            >
+              Checkout via WhatsApp
+            </a>
+            <button type="button" class="btn-text-reset" id="cart-clear-btn">Kosongkan Keranjang</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Toast Notification Region -->
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
